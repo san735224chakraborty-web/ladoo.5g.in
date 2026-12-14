@@ -1,0 +1,23 @@
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+// Mobile navigation
+menuBtn.addEventListener("click", () => {
+  const isOpen = navMenu.classList.toggle("active");
+
+  menuBtn.textContent = isOpen ? "✕" : "☰";
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
+});
+
+// Close menu after navigation
+document.querySelectorAll(".nav-menu a").forEach(link => {
+  link.addEventListener("click", () => {
+    navMenu.classList.remove("active");
+    menuBtn.textContent = "☰";
+    menuBtn.setAttribute("aria-expanded", "false");
+  });
+});
+
+// Automatic copyright year
+document.getElementById("year").textContent =
+  new Date().getFullYear();
