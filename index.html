@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e1c">
+  <meta name="description" content="Welcome to my personal portfolio. Discover my skills, projects and experience.">
+
+  <title>Your Name | Personal Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="brand">YOUR<span>.</span>NAME</a>
+
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-contact">Let's Talk ↗</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <div class="availability">
+          <span class="green-dot"></span>
+          Welcome to my personal website
+        </div>
+
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1>Your Name<span>.</span></h1>
+
+        <h2>I'm a <span class="typing" id="typing">Creative Professional</span></h2>
+
+        <p class="hero-text">
+          I'm passionate about technology, creativity and innovation.
+          I enjoy learning new things and creating meaningful digital experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:your@email.com">Email ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="image-frame">
+          <img src="assets/profile.jpg" alt="Portrait of Your Name"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="photo-placeholder">YOUR<br>PHOTO</div>
+        </div>
+        <div class="floating-card">
+          <span>✦</span>
+          Always Learning & Growing
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-title">
+        <p>DISCOVER MY STORY</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main">
+          <h3>Creating. Learning. Growing.</h3>
+          <p>
+            Hello! I'm Your Name. Welcome to my personal portfolio.
+            I'm interested in technology, creativity and personal development.
+          </p>
+          <p>
+            I believe in continuous learning and improving my abilities.
+            I enjoy exploring new ideas, solving problems and building
+            projects that make a difference.
+          </p>
+          <a href="#contact" class="text-link">Let's connect together ↗</a>
+        </div>
+
+        <div class="info-panel">
+          <div class="info-item">
+            <span>NAME</span>
+            <strong>Your Name</strong>
+          </div>
+          <div class="info-item">
+            <span>LOCATION</span>
+            <strong>Your City, India</strong>
+          </div>
+          <div class="info-item">
+            <span>PROFESSION</span>
+            <strong>Your Profession</strong>
+          </div>
+          <div class="info-item">
+            <span>EMAIL</span>
+            <strong>your@email.com</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-dark" id="skills">
+      <div class="container">
+        <div class="section-title">
+          <p>MY EXPERTISE</p>
+          <h2>Skills & <span>Technologies</span></h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="feature-card">
+            <div class="card-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Creating responsive and user-friendly websites.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon">🎨</div>
+            <h3>Creative Design</h3>
+            <p>Building attractive and modern visual experiences.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon">⚡</div>
+            <h3>Problem Solving</h3>
+            <p>Finding practical solutions to everyday challenges.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon">🚀</div>
+            <h3>Continuous Learning</h3>
+            <p>Exploring new technologies and developing skills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section container" id="services">
+      <div class="section-title">
+        <p>WHAT I OFFER</p>
+        <h2>My <span>Services</span></h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span>01</span>
+          <h3>Website Development</h3>
+          <p>Modern, responsive websites for different needs.</p>
+        </article>
+
+        <article class="service-card">
+          <span>02</span>
+          <h3>Website Design</h3>
+          <p>Clean layouts with professional visual presentation.</p>
+        </article>
+
+        <article class="service-card">
+          <span>03</span>
+          <h3>Digital Solutions</h3>
+          <p>Creative ideas and practical digital experiences.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-dark" id="projects">
+      <div class="container">
+        <div class="section-title">
+          <p>MY PORTFOLIO</p>
+          <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art art-one">🌐</div>
+            <div class="project-content">
+              <span>WEB DEVELOPMENT</span>
+              <h3>Personal Website</h3>
+              <p>A personal website showcasing information and work.</p>
+              <a href="#contact">Know More ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-two">📱</div>
+            <div class="project-content">
+              <span>RESPONSIVE DESIGN</span>
+              <h3>Modern Web Experience</h3>
+              <p>A responsive layout designed for different devices.</p>
+              <a href="#contact">Know More ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-three">✨</div>
+            <div class="project-content">
+              <span>CREATIVE PROJECT</span>
+              <h3>New Ideas</h3>
+              <p>Exploring new concepts and creative possibilities.</p>
+              <a href="#contact">Know More ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="section-title">
+        <p>GET IN TOUCH</p>
+        <h2>Let's Work <span>Together</span></h2>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Have an idea or opportunity?</h3>
+        <p>
+          I'm always interested in meeting new people,
+          sharing ideas and exploring opportunities.
+        </p>
+
+        <a class="btn btn-primary"
+           href="mailto:your@email.com?subject=Portfolio%20Enquiry">
+          Send Me an Email ↗
+        </a>
+
+        <p class="email-note">your@email.com</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand">YOUR<span>.</span>NAME</a>
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
